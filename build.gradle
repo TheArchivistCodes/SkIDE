@@ -9,7 +9,7 @@ buildscript {
     }
     dependencies {
         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
-        classpath 'com.github.unbroken-dome:gradle-testsets-plugin:1.3.2'
+        classpath 'com.github.unbroken-dome:gradle-testsets-plugin:v1.3.2'
         classpath 'net.sf.proguard:proguard-gradle:5.3.3'
     }
 }
